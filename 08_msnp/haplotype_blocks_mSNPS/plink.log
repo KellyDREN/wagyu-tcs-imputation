@@ -1,0 +1,31 @@
+PLINK v1.90b4.4 64-bit (21 May 2017)
+Options in effect:
+  --allow-extra-chr
+  --blocks no-pheno-req
+  --const-fid
+  --cow
+  --vcf 100X_probe_capture-vs-UOA_Wagyu_1_64496_filtered_updated.vcf
+
+Hostname: p2-log-2
+Working directory: /path/to/100X_probe_capture_data/Impute_mSNPs
+Start time: Mon Aug  4 16:23:21 2025
+
+Random number seed: 1754290401
+257198 MB RAM detected; reserving 128599 MB for main workspace.
+--vcf: plink-temporary.bed + plink-temporary.bim + plink-temporary.fam written.
+65133 variants loaded from .bim file.
+56 cattle (0 males, 0 females, 56 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to plink.nosex .
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 56 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: Nonmissing nonmale Y chromosome genotype(s) present; many commands
+treat these as missing.
+Total genotyping rate is 0.79057.
+65133 variants and 56 cattle pass filters and QC.
+Note: No phenotypes present.
+--blocks: 4673 haploblocks written to plink.blocks .
+Extra block details written to plink.blocks.det .
+Longest span: 194.624kb.
+
+End time: Mon Aug  4 16:23:24 2025

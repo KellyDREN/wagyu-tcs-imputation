@@ -1,0 +1,18 @@
+PLINK v1.90b4.4 64-bit (21 May 2017)
+Options in effect:
+  --bfile plink.blocks.det
+  --ld-window 99999
+  --ld-window-kb 1000
+  --ld-window-r2 0
+  --out ld_results
+  --r2
+
+Hostname: p2-log-2
+Working directory: /path/to/100X_probe_capture_data/Impute_mSNPs/haplotype_blocks_mSNPS
+Start time: Mon Aug  4 16:32:36 2025
+
+Random number seed: 1754290956
+257198 MB RAM detected; reserving 128599 MB for main workspace.
+Error: Failed to open plink.blocks.det.bed.
+
+End time: Mon Aug  4 16:32:36 2025
