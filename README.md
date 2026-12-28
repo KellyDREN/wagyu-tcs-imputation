@@ -1,6 +1,6 @@
 # wagyu-tcs-imputation
 
-Scripts for: Ren Y, Low WY, McEwin RA, Chen T, Pitchford W, Khatkar MS. **Leveraging Imputation and Low-Coverage Target Capture Sequencing for Cost-Efficient Genotyping in Cattle.** *Scientific Report*, 2026. DOI: [DOI]
+Scripts for: Ren Y, Low WY, McEwin RA, Chen T, Pitchford W, Khatkar MS. **Leveraging Imputation and Low-Coverage Target Capture Sequencing for Cost-Efficient Genotyping in Cattle.** *Scientific Report*, 2026. DOI: https://doi.org/10.21203/rs.3.rs-11045331/v1
 
 Workflow: depth masking, allele harmonisation (conform-gt) and Beagle 5.1 imputation of low-coverage target capture sequencing (TCS) data, using an array-genotyped reference panel. Imputed genotypes are evaluated against Versa50K array genotypes and low-pass sequencing data, and multiple-SNP loci (mSNPs) are identified.
 
